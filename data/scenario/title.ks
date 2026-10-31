@@ -2,8 +2,8 @@
 [cm]
 
 @clearstack
-@bg storage ="title.png" time=300
-@wait time = 100
+@bg storage ="title.png" wait=10 wait=false
+@wait time = 10
 
 *start
 
