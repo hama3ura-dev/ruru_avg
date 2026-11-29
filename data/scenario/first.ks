@@ -7,6 +7,12 @@
 ;ダイスプラグイン
 [plugin name=dice]
 
+;複数表示対応 プログレッシブバー プラグイン
+[plugin name="progressbar"]
+
+;Switch Caseが使えるプラグイン
+[plugin name=switch]
+
 
 ;ティラノスクリプトが標準で用意している便利なライブラリ群
 ;コンフィグ、CG、回想モードを使う場合は必須
