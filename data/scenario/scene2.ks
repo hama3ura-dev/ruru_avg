@@ -65,11 +65,11 @@
 ;ナレーション
 [popopo volume="0"]
 ;ルル
-[popopo frequency="G+" volume="30" chara="ruru"]
+[popopo frequency="G+" volume="&sf.sound_on==true?30:0" chara="ruru"]
 ;メルシナ
-[popopo frequency="D" volume="30" chara="melsina"]
+[popopo frequency="D" volume="&sf.sound_on==true?30:0" chara="melsina"]
 ;メイド鳥
-[popopo frequency="E" volume="30" chara="maidry"]
+[popopo frequency="E" volume="&sf.sound_on==true?30:0" chara="maidry"]
 
 
 #

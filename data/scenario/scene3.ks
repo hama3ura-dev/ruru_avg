@@ -57,11 +57,11 @@
 ;ナレーション
 [popopo volume="0"]
 ;ルル
-[popopo frequency="G+" volume="30" chara="ruru"]
+[popopo frequency="G+" volume="&sf.sound_on==true?30:0" chara="ruru"]
 ;ゴブロリン
-[popopo frequency="F" octave="-1" volume="30" chara="goblin"]
+[popopo frequency="F" octave="-1" volume="&sf.sound_on==true?30:0" chara="goblin"]
 ;メイド鳥
-[popopo frequency="E" volume="30" chara="maidry"]
+[popopo frequency="E" volume="&sf.sound_on==true?30:0" chara="maidry"]
 
 
 ;ルル登場

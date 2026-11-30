@@ -51,9 +51,9 @@
 ;ナレーション
 [popopo volume="0"]
 ;ルル
-[popopo frequency="G+" volume="30" chara="ruru"]
+[popopo frequency="G+" volume="&sf.sound_on==true?30:0" chara="ruru"]
 ;店主
-[popopo frequency="C" octave="-1" volume="30" chara="item_shop"]
+[popopo frequency="C" octave="-1" volume="&sf.sound_on==true?30:0" chara="item_shop"]
 
 #
 舞台はレインキープという巨大な都市。[p]

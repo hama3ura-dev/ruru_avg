@@ -1,25 +1,43 @@
 <!DOCTYPE html>
 <html>
-    <head>
+    <head prefix="og: https://ogp.me/ns#">
         <title>Loading TyranoScript</title>
 
         <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
         <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no" />
-        <meta name="robots" content="noindex,nofollow" />
-        <head prefix="og: https://ogp.me/ns#">
+
+        <!-- SNS（OGP）用の設定 -->
         <meta name="description" content="小猛獣ルルの冒険。TRPGオルガナイトのリプレイをAVG化しました。">
         <meta property="og:site_name" content="ruru_avg">
         <meta property="og:title" content="小猛獣ルルの冒険">
         <meta property="og:description" content="小さなケモミミ少女ルルが街で冒険者になるまでのお話です">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://hama3ura-dev.github.io/ruru_avg/">
-        <meta property="og:image" content="https://hama3ura-dev.github.io/ruru_avg//ogp.png">
+        <meta property="og:image" content="https://hama3ura-dev.github.io/ruru_avg/ogp.png">
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <meta property="og:image:alt" content="小猛獣ルルの冒険　タイトル画面">
         <meta property="og:locale" content="ja_JP">
         <!-- X（旧 Twitter）用：大きな画像付きのカードで表示する -->
         <meta name="twitter:card" content="summary_large_image">
+
+        <!-- アクセス解析（Google アナリティクス）：ブロック崩しと同じ測定 ID -->
+        <!-- 自分の PC で試しているとき（ティラノスタジオのプレビュー・ダブルクリックで開いたとき・localhost）は数えない -->
+        <script>
+            (function setupAnalytics() {
+                var id = "G-2903PKLN9Q";
+                var host = location.hostname;
+                if (location.protocol === "file:" || host === "localhost" || host === "127.0.0.1") return;
+                window.dataLayer = window.dataLayer || [];
+                window.gtag = function () { dataLayer.push(arguments); };
+                gtag("js", new Date());
+                gtag("config", id);
+                var s = document.createElement("script");
+                s.async = true;
+                s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
+                document.head.appendChild(s);
+            })();
+        </script>
 
         <link href="./tyrano/tyrano.css" rel="stylesheet" />
         <link href="./tyrano/libs/jquery-ui/jquery-ui.css" rel="stylesheet" />
